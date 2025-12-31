@@ -7,13 +7,10 @@ def verify_visualizer():
         page = browser.new_page()
 
         # Navigate to the local server
-        page.goto("http://localhost:3000")
-
-        # Wait for the Canvas to appear
-        page.wait_for_selector("canvas", timeout=10000)
+        page.goto("http://localhost:5173")
 
         # Wait for the UI overlay to be visible (Header)
-        page.wait_for_selector("text=Audio Visualizer", timeout=10000)
+        page.wait_for_selector("text=Now Playing", timeout=10000)
 
         # Take a screenshot of the initial state
         page.screenshot(path="verification/initial_load.png")

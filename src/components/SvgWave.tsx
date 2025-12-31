@@ -2,7 +2,7 @@ import React from 'react';
 import { useAudio } from '../context/AudioContext';
 
 export const SvgWave: React.FC = () => {
-  const { audioController } = useAudio();
+  useAudio();
 
   // In a real implementation, you would use the audio data
   // to dynamically generate the path 'd' attribute.

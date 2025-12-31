@@ -1,4 +1,4 @@
-import React, { useRef, useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useAudio } from '../context/AudioContext';
 
 const formatTime = (seconds: number) => {
@@ -9,7 +9,6 @@ const formatTime = (seconds: number) => {
 
 export const UIOverlay: React.FC = () => {
   const { play, pause, seek, isPlaying, audioController } = useAudio();
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
